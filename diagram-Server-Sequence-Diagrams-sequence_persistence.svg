@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1221px" preserveAspectRatio="none" style="width:931px;height:1221px;" version="1.1" viewBox="0 0 931 1221" width="931px" zoomAndPan="magnify"><defs/><g><rect fill="#FFFFFF" height="1207.3203" style="stroke: #000000; stroke-width: 1.0;" width="917" x="3" y="3"/><path d="M203,4 L203,9.9688 L193,19.9688 L3,19.9688 " fill="none" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="6" y="15.1387">sd</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="169" x="27" y="15.1387">Snapshot Persistence Flow</text><rect fill="#F1F5F9" height="433.3359" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="249" y="173.5469"/><rect fill="#F1F5F9" height="336.4766" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="577" y="270.4063"/><rect fill="#F1F5F9" height="444.8594" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="577" y="674.4922"/><rect fill="#FFFFFF" height="80.25" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="384" x="331" y="362.3281"/><rect fill="#FFFFFF" height="41.6094" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="338" x="495" y="514.9922"/><rect fill="#FFFFFF" height="397.2188" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="578" x="311" y="715.1328"/><rect fill="#FFFFFF" height="329.9688" style="stroke: none; stroke-width: 1.0;" width="578" x="311" y="782.3828"/><rect fill="#FFFFFF" height="171.7969" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="512" x="321" y="882.2734"/><rect fill="#FFFFFF" height="116.1875" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="427" x="331" y="930.8828"/><rect fill="#FFFFFF" height="61.5781" style="stroke: none; stroke-width: 1.0;" width="427" x="331" y="985.4922"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="90" x2="90" y1="103.9375" y2="1129.3516"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="254" x2="254" y1="103.9375" y2="1129.3516"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="418" x2="418" y1="103.9375" y2="1129.3516"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="582" x2="582" y1="103.9375" y2="1129.3516"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="746" x2="746" y1="103.9375" y2="1129.3516"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="856" x2="856" y1="103.9375" y2="1129.3516"/><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="23" y="74.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="120" x="30" y="93.1074">SnapshotWorker</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="23" y="1128.3516"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="120" x="30" y="1146.4902">SnapshotWorker</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="187" y="61"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="48" x="230" y="79.1387">Engine</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="115" x="196.5" y="93.1074">(serial dispatch)</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="187" y="1128.3516"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="48" x="230" y="1146.4902">Engine</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="115" x="196.5" y="1160.459">(serial dispatch)</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="351" y="74.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="43" x="396.5" y="93.1074">Cache</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="351" y="1128.3516"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="43" x="396.5" y="1146.4902">Cache</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="515" y="61"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="540" y="79.1387">persistence</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="82" x="541" y="93.1074">(gob codec)</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="515" y="1128.3516"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="540" y="1146.4902">persistence</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="82" x="541" y="1160.459">(gob codec)</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="679" y="74.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="77" x="707.5" y="93.1074">FileSystem</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="679" y="1128.3516"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="77" x="707.5" y="1146.4902">FileSystem</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="40" x="833" y="101.1074">main()</text><ellipse cx="856" cy="36.9688" fill="#DBEAFE" rx="8" ry="8" style="stroke: #1E40AF; stroke-width: 2.0;"/><path d="M856,44.9688 L856,71.9688 M843,52.9688 L869,52.9688 M856,71.9688 L843,86.9688 M856,71.9688 L869,86.9688 " fill="none" style="stroke: #1E40AF; stroke-width: 2.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="40" x="833" y="1139.4902">main()</text><ellipse cx="856" cy="1152.3203" fill="#DBEAFE" rx="8" ry="8" style="stroke: #1E40AF; stroke-width: 2.0;"/><path d="M856,1160.3203 L856,1187.3203 M843,1168.3203 L869,1168.3203 M856,1187.3203 L843,1202.3203 M856,1187.3203 L869,1202.3203 " fill="none" style="stroke: #1E40AF; stroke-width: 2.0;"/><rect fill="#F1F5F9" height="433.3359" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="249" y="173.5469"/><rect fill="#F1F5F9" height="336.4766" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="577" y="270.4063"/><rect fill="#F1F5F9" height="444.8594" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="577" y="674.4922"/><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="905" x="8" y="133.9219"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="913" y1="133.9219" y2="133.9219"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="913" y1="136.9219" y2="136.9219"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="364" x="278.5" y="123.9375"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="346" x="284.5" y="139.0762">Save Snapshot (periodic or SNAPSHOT command)</text><polygon fill="#334155" points="237,169.5469,247,173.5469,237,177.5469,241,173.5469" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="90" x2="243" y1="173.5469" y2="173.5469"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="60" x="139.5" y="169.1885">Dispatch(fn)</text><path d="M185,190.5469 L185,243.5469 A4,4 0 0 0 189,247.5469 L319,247.5469 A4,4 0 0 0 323,243.5469 L323,196.5469 L313,186.5469 L189,186.5469 A4,4 0 0 0 185,190.5469 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><path d="M313,186.5469 L313,194.5469 A2,2 0 0 0 315,196.5469 L323,196.5469 L313,186.5469 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="116" x="191" y="201.7573">Engine.Run acquires</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="111" x="191" y="214.562">cache.Lock() before</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="98" x="191" y="227.3667">executing fn, and</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="117" x="191" y="240.1714">cache.Unlock() after.</text><polygon fill="#334155" points="565,266.4063,575,270.4063,565,274.4063,569,270.4063" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="259" x2="571" y1="270.4063" y2="270.4063"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="155" x="340.5" y="266.0479">SaveSnapshot(filename, cache)</text><polygon fill="#334155" points="734,292.0469,744,296.0469,734,300.0469,738,296.0469" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="296.0469" y2="296.0469"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="98" x="617.5" y="291.6885">os.Create(filename)</text><polygon fill="#334155" points="598,317.6875,588,321.6875,598,325.6875,594,321.6875" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="592" x2="745" y1="321.6875" y2="321.6875"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="49" x="642" y="317.3291">file handle</text><polygon fill="#334155" points="429,343.3281,419,347.3281,429,351.3281,425,347.3281" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="423" x2="576" y1="347.3281" y2="347.3281"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="49" x="473" y="342.9697">Range(fn)</text><path d="M335,362.3281 L407,362.3281 L407,367.3281 L397,377.3281 L331,377.3281 L331,366.3281 " fill="#F8FAFC" style="stroke: #94A3B8; stroke-width: 1.0;"/><rect fill="none" height="80.25" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="384" x="331" y="362.3281"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="31" x="346" y="374.4668">loop</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="100" x="422" y="375.4668">[For each key]</text><polygon fill="#334155" points="565,391.9375,575,395.9375,565,399.9375,569,395.9375" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="418" x2="571" y1="395.9375" y2="395.9375"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="103" x="446" y="391.5791">key, entry, expiration</text><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="629" y1="421.5781" y2="421.5781"/><line style="stroke: #334155; stroke-width: 1.0;" x1="629" x2="629" y1="421.5781" y2="434.5781"/><line style="stroke: #334155; stroke-width: 1.0;" x1="588" x2="629" y1="434.5781" y2="434.5781"/><polygon fill="#334155" points="598,430.5781,588,434.5781,598,438.5781,594,434.5781" style="stroke: #334155; stroke-width: 1.0;"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="109" x="594" y="417.2197">Collect SnapshotEntry</text><polygon fill="#334155" points="734,479.6055,744,483.6055,734,487.6055,738,483.6055" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="483.6055" y2="483.6055"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="92" x="620.5" y="479.2471">gob.Encode(count)</text><path d="M751,458.5781 L751,498.5781 A4,4 0 0 0 755,502.5781 L899,502.5781 A4,4 0 0 0 903,498.5781 L903,464.5781 L893,454.5781 L755,454.5781 A4,4 0 0 0 751,458.5781 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><path d="M893,454.5781 L893,462.5781 A2,2 0 0 0 895,464.5781 L903,464.5781 L893,454.5781 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="104" x="757" y="469.7886">Count header first</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="131" x="757" y="482.5933">so decoder knows how</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="112" x="757" y="495.3979">many entries follow</text><path d="M499,514.9922 L571,514.9922 L571,519.9922 L561,529.9922 L495,529.9922 L495,518.9922 " fill="#F8FAFC" style="stroke: #94A3B8; stroke-width: 1.0;"/><rect fill="none" height="41.6094" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="338" x="495" y="514.9922"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="31" x="510" y="527.1309">loop</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="180" x="586" y="528.1309">[For each SnapshotEntry]</text><polygon fill="#334155" points="734,544.6016,744,548.6016,734,552.6016,738,548.6016" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="548.6016" y2="548.6016"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="91" x="621" y="544.2432">gob.Encode(entry)</text><polygon fill="#334155" points="734,577.2422,744,581.2422,734,585.2422,738,581.2422" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="581.2422" y2="581.2422"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="52" x="640.5" y="576.8838">file.Close()</text><polygon fill="#334155" points="265,602.8828,255,606.8828,265,610.8828,261,606.8828" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="259" x2="581" y1="606.8828" y2="606.8828"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="58" x="389" y="602.5244">nil (success)</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="905" x="8" y="634.8672"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="913" y1="634.8672" y2="634.8672"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="913" y1="637.8672" y2="637.8672"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="348" x="286.5" y="624.8828"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="330" x="292.5" y="640.0215">Load Snapshot (startup, before engine starts)</text><polygon fill="#334155" points="598,670.4922,588,674.4922,598,678.4922,594,674.4922" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="592" x2="855" y1="674.4922" y2="674.4922"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="154" x="644.5" y="670.1338">LoadSnapshot(filename, cache)</text><polygon fill="#334155" points="734,696.1328,744,700.1328,734,704.1328,738,700.1328" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="700.1328" y2="700.1328"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="90" x="621.5" y="695.7744">os.Open(filename)</text><path d="M315,715.1328 L375,715.1328 L375,720.1328 L365,730.1328 L311,730.1328 L311,719.1328 " fill="#F8FAFC" style="stroke: #94A3B8; stroke-width: 1.0;"/><rect fill="none" height="397.2188" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="578" x="311" y="715.1328"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="19" x="326" y="727.2715">alt</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="108" x="390" y="728.2715">[File not found]</text><polygon fill="#334155" points="598,744.7422,588,748.7422,598,752.7422,594,748.7422" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="592" x2="745" y1="748.7422" y2="748.7422"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="57" x="638" y="744.3838">ErrNotExist</text><polygon fill="#334155" points="844,770.3828,854,774.3828,844,778.3828,848,774.3828" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="587" x2="850" y1="774.3828" y2="774.3828"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="75" x="684" y="770.0244">nil (skip silently)</text><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="311" x2="889" y1="783.3828" y2="783.3828"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="81" x="316" y="794.5215">[File exists]</text><polygon fill="#334155" points="598,811.9922,588,815.9922,598,819.9922,594,815.9922" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="592" x2="745" y1="815.9922" y2="815.9922"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="49" x="642" y="811.6338">file handle</text><polygon fill="#334155" points="429,837.6328,419,841.6328,429,845.6328,425,841.6328" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="423" x2="576" y1="841.6328" y2="841.6328"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="34" x="480.5" y="837.2744">Clear()</text><polygon fill="#334155" points="734,863.2734,744,867.2734,734,871.2734,738,867.2734" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="867.2734" y2="867.2734"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="102" x="615.5" y="862.915">gob.Decode(&amp;count)</text><path d="M325,882.2734 L397,882.2734 L397,887.2734 L387,897.2734 L321,897.2734 L321,886.2734 " fill="#F8FAFC" style="stroke: #94A3B8; stroke-width: 1.0;"/><rect fill="none" height="171.7969" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="512" x="321" y="882.2734"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="31" x="336" y="894.4121">loop</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="93" x="412" y="895.4121">[count times]</text><polygon fill="#334155" points="734,911.8828,744,915.8828,734,919.8828,738,915.8828" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="915.8828" y2="915.8828"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="101" x="616" y="911.5244">gob.Decode(&amp;entry)</text><path d="M335,930.8828 L395,930.8828 L395,935.8828 L385,945.8828 L331,945.8828 L331,934.8828 " fill="#F8FAFC" style="stroke: #94A3B8; stroke-width: 1.0;"/><rect fill="none" height="116.1875" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="427" x="331" y="930.8828"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="19" x="346" y="943.0215">alt</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="231" x="410" y="944.0215">[entry.Expiration &gt; 0 &amp;&amp; expired]</text><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="629" y1="964.4922" y2="964.4922"/><line style="stroke: #334155; stroke-width: 1.0;" x1="629" x2="629" y1="964.4922" y2="977.4922"/><line style="stroke: #334155; stroke-width: 1.0;" x1="588" x2="629" y1="977.4922" y2="977.4922"/><polygon fill="#334155" points="598,973.4922,588,977.4922,598,981.4922,594,977.4922" style="stroke: #334155; stroke-width: 1.0;"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="79" x="594" y="960.1338">Skip (don't load)</text><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="331" x2="758" y1="986.4922" y2="986.4922"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="43" x="336" y="997.6309">[valid]</text><polygon fill="#334155" points="429,1025.0859,419,1029.0859,429,1033.0859,425,1029.0859" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="423" x2="576" y1="1029.0859" y2="1029.0859"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="126" x="434.5" y="1024.7275">RawLoad(key, value, exp)</text><path d="M592,1010.4609 L592,1037.4609 A4,4 0 0 0 596,1041.4609 L744,1041.4609 A4,4 0 0 0 748,1037.4609 L748,1016.4609 L738,1006.4609 L596,1006.4609 A4,4 0 0 0 592,1010.4609 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><path d="M738,1006.4609 L738,1014.4609 A2,2 0 0 0 740,1016.4609 L748,1016.4609 L738,1006.4609 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="135" x="598" y="1021.6714">Bypasses memory limit</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="128" x="598" y="1034.4761">and OnMutate callback</text><polygon fill="#334155" points="734,1074.7109,744,1078.7109,734,1082.7109,738,1078.7109" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="740" y1="1078.7109" y2="1078.7109"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="52" x="640.5" y="1074.3525">file.Close()</text><polygon fill="#334155" points="844,1100.3516,854,1104.3516,844,1108.3516,848,1104.3516" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="587" x2="850" y1="1104.3516" y2="1104.3516"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="58" x="692.5" y="1099.9932">nil (success)</text><!--MD5=[56baa2a20ba092800414179fb49eb09b]
+@startuml sequence_persistence
+
+
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "JetBrains Mono, Fira Code, Consolas, monospace"
+skinparam defaultFontSize 12
+skinparam defaultFontColor #0F172A
+skinparam roundCorner 8
+skinparam wrapWidth 220
+skinparam minClassWidth 120
+skinparam linetype ortho
+skinparam ranksep 50
+skinparam nodesep 30
+
+skinparam frameBorderColor #334155
+skinparam frameBackgroundColor #FFFFFF
+skinparam frameFontColor #0F172A
+skinparam frameFontSize 16
+skinparam frameFontStyle bold
+
+skinparam noteBorderColor #94A3B8
+skinparam noteBackgroundColor #FFFDE7
+skinparam noteFontColor #0F172A
+skinparam noteFontSize 11
+
+skinparam sequenceArrowThickness 1.5
+skinparam sequenceArrowColor #334155
+skinparam sequenceParticipantBorderColor #1E40AF
+skinparam sequenceParticipantBackgroundColor #DBEAFE
+skinparam sequenceParticipantFontColor #0F172A
+skinparam sequenceParticipantFontStyle bold
+skinparam sequenceParticipantPadding 10
+skinparam sequenceMessageAlignment center
+skinparam sequenceLifeLineBorderColor #94A3B8
+skinparam sequenceLifeLineBackgroundColor #F1F5F9
+skinparam sequenceGroupBorderColor #94A3B8
+skinparam sequenceGroupBackgroundColor #F8FAFC
+skinparam sequenceGroupFontColor #0F172A
+skinparam sequenceGroupHeaderFontColor #1E40AF
+skinparam sequenceDividerBorderColor #334155
+skinparam sequenceDividerBackgroundColor #F1F5F9
+skinparam sequenceDividerFontColor #1E40AF
+skinparam sequenceDividerFontStyle bold
+skinparam sequenceBoxBorderColor #94A3B8
+skinparam sequenceBoxBackgroundColor #F8FAFC
+skinparam sequenceActorBorderColor #1E40AF
+skinparam sequenceActorBackgroundColor #DBEAFE
+skinparam sequenceActorFontColor #0F172A
+
+skinparam stateBorderColor #334155
+skinparam stateBackgroundColor #F8FAFC
+skinparam stateFontColor #0F172A
+skinparam stateArrowColor #334155
+skinparam stateAttributeFontColor #475569
+skinparam stateMessageAlignment center
+skinparam stateArrowThickness 1
+skinparam statePadding 12
+
+skinparam packageBorderColor #334155
+skinparam packageBackgroundColor #F8FAFC
+skinparam packageFontColor #0F172A
+skinparam packageFontStyle bold
+skinparam componentBorderColor #1E40AF
+skinparam componentBackgroundColor #DBEAFE
+skinparam componentFontColor #0F172A
+skinparam componentStyle rectangle
+
+skinparam rectangleBorderColor #334155
+skinparam rectangleBackgroundColor #F8FAFC
+skinparam rectangleFontColor #0F172A
+skinparam rectangleFontStyle bold
+
+skinparam arrowColor #334155
+skinparam arrowFontColor #475569
+skinparam arrowFontSize 10
+skinparam arrowMessageAlignment center
+
+skinparam activityBorderColor #334155
+skinparam activityBackgroundColor #DBEAFE
+skinparam activityFontColor #0F172A
+
+mainframe **sd** Snapshot Persistence Flow
+
+participant "SnapshotWorker" as Worker
+participant "Engine\n(serial dispatch)" as Engine
+participant "Cache" as Cache
+participant "persistence\n(gob codec)" as Persist
+participant "FileSystem" as FS
+actor "main()" as Main
+
+== Save Snapshot (periodic or SNAPSHOT command) ==
+
+Worker -> Engine : Dispatch(fn)
+activate Engine
+
+note over Engine
+  Engine.Run acquires
+  cache.Lock() before
+  executing fn, and
+  cache.Unlock() after.
+end note
+
+Engine -> Persist : SaveSnapshot(filename, cache)
+activate Persist
+
+Persist -> FS : os.Create(filename)
+FS - -> Persist : file handle
+
+Persist -> Cache : Range(fn)
+loop For each key
+    Cache - -> Persist : key, entry, expiration
+    Persist -> Persist : Collect SnapshotEntry
+end
+
+Persist -> FS : gob.Encode(count)
+note right : Count header first\nso decoder knows how\nmany entries follow
+
+loop For each SnapshotEntry
+    Persist -> FS : gob.Encode(entry)
+end
+
+Persist -> FS : file.Close()
+Persist - -> Engine : nil (success)
+deactivate Persist
+
+deactivate Engine
+
+== Load Snapshot (startup, before engine starts) ==
+
+Main -> Persist : LoadSnapshot(filename, cache)
+activate Persist
+
+Persist -> FS : os.Open(filename)
+
+alt File not found
+    FS - -> Persist : ErrNotExist
+    Persist - -> Main : nil (skip silently)
+else File exists
+    FS - -> Persist : file handle
+    Persist -> Cache : Clear()
+
+    Persist -> FS : gob.Decode(&count)
+
+    loop count times
+        Persist -> FS : gob.Decode(&entry)
+
+        alt entry.Expiration > 0 && expired
+            Persist -> Persist : Skip (don't load)
+        else valid
+            Persist -> Cache : RawLoad(key, value, exp)
+            note right : Bypasses memory limit\nand OnMutate callback
+        end
+    end
+
+    Persist -> FS : file.Close()
+    Persist - -> Main : nil (success)
+end
+
+deactivate Persist
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 17.0.18+8
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="516px" preserveAspectRatio="none" style="width:758px;height:516px;background:#000000;" version="1.1" viewBox="0 0 758 516" width="758px" zoomAndPan="magnify"><defs/><g><rect fill="#1E1A09" height="1" style="stroke: #1E1A09; stroke-width: 1.0;" width="1" x="0" y="0"/><rect fill="#33FF02" height="21.2969" style="stroke: #33FF02; stroke-width: 1.0;" width="593" x="5" y="5"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="423" x="6" y="20">[From state_embedded_plugin_lifecycle.puml (line 6) ]</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="40.2969"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="342" x="5" y="56.5938">@startuml state_embedded_plugin_lifecycle</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="72.8906"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="89.1875"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="293" x="5" y="105.4844">skinparam backgroundColor #FFFFFF</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="215" x="5" y="121.7813">skinparam shadowing false</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="15" x="5" y="138.0781">...</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="175" x="5" y="154.375">... ( skipping 60 lines )</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="15" x="5" y="170.6719">...</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="329" x="5" y="186.9688">skinparam componentFontColor #0F172A</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="294" x="5" y="203.2656">skinparam componentStyle rectangle</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="219.5625"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="334" x="5" y="235.8594">skinparam rectangleBorderColor #334155</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="373" x="5" y="252.1563">skinparam rectangleBackgroundColor #F8FAFC</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="315" x="5" y="268.4531">skinparam rectangleFontColor #0F172A</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="274" x="5" y="284.75">skinparam rectangleFontStyle bold</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="301.0469"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="252" x="5" y="317.3438">skinparam arrowColor #334155</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="287" x="5" y="333.6406">skinparam arrowFontColor #475569</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="226" x="5" y="349.9375">skinparam arrowFontSize 10</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="339" x="5" y="366.2344">skinparam arrowMessageAlignment center</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="382.5313"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="315" x="5" y="398.8281">skinparam activityBorderColor #334155</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="354" x="5" y="415.125">skinparam activityBackgroundColor #DBEAFE</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="296" x="5" y="431.4219">skinparam activityFontColor #0F172A</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="447.7188"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="593" x="5" y="464.0156">frame "Embedded Plugin Lifecycle (compile-time-linked, in-process)" as F {</text><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="0" x="10" y="480.3125"/><text fill="#33FF02" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="731" x="25" y="496.6094">state "Registered" as Registered : init() called\nviaPLUGINS build-arg\n(e.g. crashdump, otlp)</text><text fill="#FF0000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="106" x="10" y="512.9063">Syntax Error?</text><!--MD5=[12a8b7464c0d595addf315bbe99d5a49]
+@startuml state_embedded_plugin_lifecycle
+
+
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "JetBrains Mono, Fira Code, Consolas, monospace"
+skinparam defaultFontSize 12
+skinparam defaultFontColor #0F172A
+skinparam roundCorner 8
+skinparam wrapWidth 220
+skinparam minClassWidth 120
+skinparam linetype ortho
+skinparam ranksep 50
+skinparam nodesep 30
+
+skinparam frameBorderColor #334155
+skinparam frameBackgroundColor #FFFFFF
+skinparam frameFontColor #0F172A
+skinparam frameFontSize 16
+skinparam frameFontStyle bold
+
+skinparam noteBorderColor #94A3B8
+skinparam noteBackgroundColor #FFFDE7
+skinparam noteFontColor #0F172A
+skinparam noteFontSize 11
+
+skinparam sequenceArrowThickness 1.5
+skinparam sequenceArrowColor #334155
+skinparam sequenceParticipantBorderColor #1E40AF
+skinparam sequenceParticipantBackgroundColor #DBEAFE
+skinparam sequenceParticipantFontColor #0F172A
+skinparam sequenceParticipantFontStyle bold
+skinparam sequenceParticipantPadding 10
+skinparam sequenceMessageAlignment center
+skinparam sequenceLifeLineBorderColor #94A3B8
+skinparam sequenceLifeLineBackgroundColor #F1F5F9
+skinparam sequenceGroupBorderColor #94A3B8
+skinparam sequenceGroupBackgroundColor #F8FAFC
+skinparam sequenceGroupFontColor #0F172A
+skinparam sequenceGroupHeaderFontColor #1E40AF
+skinparam sequenceDividerBorderColor #334155
+skinparam sequenceDividerBackgroundColor #F1F5F9
+skinparam sequenceDividerFontColor #1E40AF
+skinparam sequenceDividerFontStyle bold
+skinparam sequenceBoxBorderColor #94A3B8
+skinparam sequenceBoxBackgroundColor #F8FAFC
+skinparam sequenceActorBorderColor #1E40AF
+skinparam sequenceActorBackgroundColor #DBEAFE
+skinparam sequenceActorFontColor #0F172A
+
+skinparam stateBorderColor #334155
+skinparam stateBackgroundColor #F8FAFC
+skinparam stateFontColor #0F172A
+skinparam stateArrowColor #334155
+skinparam stateAttributeFontColor #475569
+skinparam stateMessageAlignment center
+skinparam stateArrowThickness 1
+skinparam statePadding 12
+
+skinparam packageBorderColor #334155
+skinparam packageBackgroundColor #F8FAFC
+skinparam packageFontColor #0F172A
+skinparam packageFontStyle bold
+skinparam componentBorderColor #1E40AF
+skinparam componentBackgroundColor #DBEAFE
+skinparam componentFontColor #0F172A
+skinparam componentStyle rectangle
+
+skinparam rectangleBorderColor #334155
+skinparam rectangleBackgroundColor #F8FAFC
+skinparam rectangleFontColor #0F172A
+skinparam rectangleFontStyle bold
+
+skinparam arrowColor #334155
+skinparam arrowFontColor #475569
+skinparam arrowFontSize 10
+skinparam arrowMessageAlignment center
+
+skinparam activityBorderColor #334155
+skinparam activityBackgroundColor #DBEAFE
+skinparam activityFontColor #0F172A
+
+frame "Embedded Plugin Lifecycle (compile-time-linked, in-process)" as F {
+
+    state "Registered" as Registered : init() called\nviaPLUGINS build-arg\n(e.g. crashdump, otlp)
+
+    state "BootInit" as BootInit : Before config.Load\nOnly env vars available\nzerolog stderr wired
+
+    state "ConfigLoaded" as ConfigLoaded : After config parses\nmay upgrade settings\n(YAML > env)
+
+    state "Running" as Running : Alongside IPC plugins\nSees every event from t=0
+
+    state "ProcessShutdown" as ProcessShutdown : Deferred in main\nRuns even on panic\n(after crashdump write)
+
+    state "PanicRecover" as PanicRecover : invoke() recover\nStrict: halt server\nDefault: log and continue
+
+    [*] - -> Registered
+    Registered - -> BootInit : embedded.BootAll(ctx)
+    BootInit - -> ConfigLoaded : embedded.ConfigLoadedAll
+    ConfigLoaded - -> Running
+
+    BootInit -[#EF4444]-> PanicRecover : panic / err
+    ConfigLoaded -[#EF4444]-> PanicRecover : panic / err
+    PanicRecover - -> Running : Register (non-strict)
+    PanicRecover -[#EF4444,bold]-> [*] : RegisterStrict (halt)
+
+    Running - -> ProcessShutdown : SIGTERM / panic
+    ProcessShutdown - -> [*]
+}
+
+note right of BootInit
+  Panic-unwind order (LIFO):
+  1. log pipe close + collector.Wait
+  2. embedded.ShutdownAll
+     — OTLP ForceFlush runs HERE
+  3. ctx cancel
+  4. crashdump.WriteFromPanic
+  5. re-raise for runtime stack
+end note
+
+note right of Registered
+  Registry: two tiers
+  - Register (default)    — recover, continue
+  - RegisterStrict        — halt on failure
+  Use strict only when you
+  truly need halt-on-fail
+  visibility from t=0.
+end note
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 17.0.18+8
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

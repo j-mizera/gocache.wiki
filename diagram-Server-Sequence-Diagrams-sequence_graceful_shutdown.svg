@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="817px" preserveAspectRatio="none" style="width:1010px;height:817px;" version="1.1" viewBox="0 0 1010 817" width="1010px" zoomAndPan="magnify"><defs/><g><rect fill="#FFFFFF" height="803.9531" style="stroke: #000000; stroke-width: 1.0;" width="996" x="3" y="3"/><path d="M230,4 L230,9.9688 L220,19.9688 L3,19.9688 " fill="none" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="17" x="6" y="15.1387">sd</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="196" x="27" y="15.1387">Graceful Shutdown with Plugins</text><rect fill="#F1F5F9" height="64.2813" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="577" y="271.4063"/><rect fill="#FFFFFF" height="41.6094" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="338" x="331" y="350.6875"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="90" x2="90" y1="69.9063" y2="757.0156"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="254" x2="254" y1="69.9063" y2="757.0156"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="418" x2="418" y1="69.9063" y2="757.0156"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="582" x2="582" y1="69.9063" y2="757.0156"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="746" x2="746" y1="69.9063" y2="757.0156"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="910" x2="910" y1="69.9063" y2="757.0156"/><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="23" y="40.9375"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="68" x="56" y="59.0762">OS Signal</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="23" y="756.0156"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="68" x="56" y="774.1543">OS Signal</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="187" y="40.9375"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="198" y="59.0762">GoCache Server</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="187" y="756.0156"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="198" y="774.1543">GoCache Server</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="351" y="40.9375"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="111" x="362.5" y="59.0762">Plugin Manager</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="351" y="756.0156"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="111" x="362.5" y="774.1543">Plugin Manager</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="515" y="40.9375"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="104" x="530" y="59.0762">Plugin Process</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="515" y="756.0156"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="104" x="530" y="774.1543">Plugin Process</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="679" y="26.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="41" x="725.5" y="45.1074">Client</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="88" x="702" y="59.0762">Connections</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="679" y="756.0156"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="41" x="725.5" y="774.1543">Client</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="88" x="702" y="788.123">Connections</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="843" y="26.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="868" y="45.1074">Background</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="60" x="880" y="59.0762">Workers</text><rect fill="#DBEAFE" height="41.9375" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="843" y="756.0156"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="868" y="774.1543">Background</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="60" x="880" y="788.123">Workers</text><rect fill="#F1F5F9" height="64.2813" style="stroke: #94A3B8; stroke-width: 1.0;" width="10" x="577" y="271.4063"/><polygon fill="#334155" points="242,93.5469,252,97.5469,242,101.5469,246,97.5469" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="90" x2="248" y1="97.5469" y2="97.5469"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="89" x="127.5" y="93.1885">SIGTERM / SIGINT</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="984" x="8" y="125.5313"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="125.5313" y2="125.5313"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="128.5313" y2="128.5313"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="232" x="384" y="115.5469"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="214" x="390" y="130.6855">Step 1: Stop New Connections</text><line style="stroke: #334155; stroke-width: 1.0;" x1="254" x2="296" y1="165.1563" y2="165.1563"/><line style="stroke: #334155; stroke-width: 1.0;" x1="296" x2="296" y1="165.1563" y2="178.1563"/><line style="stroke: #334155; stroke-width: 1.0;" x1="255" x2="296" y1="178.1563" y2="178.1563"/><polygon fill="#334155" points="265,174.1563,255,178.1563,265,182.1563,261,178.1563" style="stroke: #334155; stroke-width: 1.0;"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="65" x="261" y="160.7979">Close listener</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="984" x="8" y="206.1406"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="206.1406" y2="206.1406"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="209.1406" y2="209.1406"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="192" x="404" y="196.1563"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="174" x="410" y="211.2949">Step 2: Plugin Shutdown</text><polygon fill="#334155" points="406,241.7656,416,245.7656,406,249.7656,410,245.7656" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="254" x2="412" y1="245.7656" y2="245.7656"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="114" x="279" y="241.4072">Initiate plugin shutdown</text><polygon fill="#334155" points="565,267.4063,575,271.4063,565,275.4063,569,271.4063" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="418" x2="571" y1="271.4063" y2="271.4063"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="129" x="433" y="267.0479">SHUTDOWN (timeout=5s)</text><line style="stroke: #334155; stroke-width: 1.0;" x1="587" x2="629" y1="297.0469" y2="297.0469"/><line style="stroke: #334155; stroke-width: 1.0;" x1="629" x2="629" y1="297.0469" y2="310.0469"/><line style="stroke: #334155; stroke-width: 1.0;" x1="588" x2="629" y1="310.0469" y2="310.0469"/><polygon fill="#334155" points="598,306.0469,588,310.0469,598,314.0469,594,310.0469" style="stroke: #334155; stroke-width: 1.0;"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="64" x="594" y="292.6885">Stop workers</text><polygon fill="#334155" points="429,331.6875,419,335.6875,429,339.6875,425,335.6875" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="423" x2="581" y1="335.6875" y2="335.6875"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="88" x="456" y="331.3291">SHUTDOWN_ACK</text><path d="M335,350.6875 L395,350.6875 L395,355.6875 L385,365.6875 L331,365.6875 L331,354.6875 " fill="#F8FAFC" style="stroke: #94A3B8; stroke-width: 1.0;"/><rect fill="none" height="41.6094" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="338" x="331" y="350.6875"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="19" x="346" y="362.8262">alt</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="67" x="410" y="363.8262">[Timeout]</text><polygon fill="#EF4444" points="570,380.2969,580,384.2969,570,388.2969,574,384.2969" style="stroke: #EF4444; stroke-width: 1.0;"/><line style="stroke: #EF4444; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="418" x2="576" y1="384.2969" y2="384.2969"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="76" x="462" y="379.9385">SIGKILL (force)</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="984" x="8" y="419.2813"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="419.2813" y2="419.2813"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="422.2813" y2="422.2813"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="158" x="421" y="409.2969"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="140" x="427" y="424.4355">Step 3: Wait Clients</text><polygon fill="#334155" points="734,454.9063,744,458.9063,734,462.9063,738,458.9063" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="254" x2="740" y1="458.9063" y2="458.9063"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="95" x="452.5" y="454.5479">Wait (timeout=10s)</text><polygon fill="#334155" points="265,480.5469,255,484.5469,265,488.5469,261,484.5469" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="259" x2="745" y1="484.5469" y2="484.5469"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="77" x="461.5" y="480.1885">All disconnected</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="984" x="8" y="512.5313"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="512.5313" y2="512.5313"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="515.5313" y2="515.5313"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="169" x="415.5" y="502.5469"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="151" x="421.5" y="517.6855">Step 4: Stop Workers</text><polygon fill="#334155" points="898,548.1563,908,552.1563,898,556.1563,902,552.1563" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="254" x2="904" y1="552.1563" y2="552.1563"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="27" x="568.5" y="547.7979">STOP</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="984" x="8" y="580.1406"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="580.1406" y2="580.1406"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="583.1406" y2="583.1406"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="178" x="411" y="570.1563"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="160" x="417" y="585.2949">Step 5: Save Snapshot</text><line style="stroke: #334155; stroke-width: 1.0;" x1="254" x2="296" y1="619.7656" y2="619.7656"/><line style="stroke: #334155; stroke-width: 1.0;" x1="296" x2="296" y1="619.7656" y2="632.7656"/><line style="stroke: #334155; stroke-width: 1.0;" x1="255" x2="296" y1="632.7656" y2="632.7656"/><polygon fill="#334155" points="265,628.7656,255,632.7656,265,636.7656,261,632.7656" style="stroke: #334155; stroke-width: 1.0;"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="137" x="261" y="615.4072">persistence.SaveSnapshot()</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="984" x="8" y="660.75"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="660.75" y2="660.75"/><line style="stroke: #334155; stroke-width: 1.0;" x1="8" x2="992" y1="663.75" y2="663.75"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="157" x="421.5" y="650.7656"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="139" x="427.5" y="665.9043">Step 6: Stop Engine</text><line style="stroke: #334155; stroke-width: 1.0;" x1="254" x2="296" y1="700.375" y2="700.375"/><line style="stroke: #334155; stroke-width: 1.0;" x1="296" x2="296" y1="700.375" y2="713.375"/><line style="stroke: #334155; stroke-width: 1.0;" x1="255" x2="296" y1="713.375" y2="713.375"/><polygon fill="#334155" points="265,709.375,255,713.375,265,717.375,261,713.375" style="stroke: #334155; stroke-width: 1.0;"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="66" x="261" y="696.0166">engine.Stop()</text><polygon fill="#334155" points="101,735.0156,91,739.0156,101,743.0156,97,739.0156" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="95" x2="253" y1="739.0156" y2="739.0156"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="49" x="147.5" y="734.6572">Clean exit</text><!--MD5=[951e0998211d5b13146a0c1f04c9597a]
+@startuml sequence_graceful_shutdown
+
+
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "JetBrains Mono, Fira Code, Consolas, monospace"
+skinparam defaultFontSize 12
+skinparam defaultFontColor #0F172A
+skinparam roundCorner 8
+skinparam wrapWidth 220
+skinparam minClassWidth 120
+skinparam linetype ortho
+skinparam ranksep 50
+skinparam nodesep 30
+
+skinparam frameBorderColor #334155
+skinparam frameBackgroundColor #FFFFFF
+skinparam frameFontColor #0F172A
+skinparam frameFontSize 16
+skinparam frameFontStyle bold
+
+skinparam noteBorderColor #94A3B8
+skinparam noteBackgroundColor #FFFDE7
+skinparam noteFontColor #0F172A
+skinparam noteFontSize 11
+
+skinparam sequenceArrowThickness 1.5
+skinparam sequenceArrowColor #334155
+skinparam sequenceParticipantBorderColor #1E40AF
+skinparam sequenceParticipantBackgroundColor #DBEAFE
+skinparam sequenceParticipantFontColor #0F172A
+skinparam sequenceParticipantFontStyle bold
+skinparam sequenceParticipantPadding 10
+skinparam sequenceMessageAlignment center
+skinparam sequenceLifeLineBorderColor #94A3B8
+skinparam sequenceLifeLineBackgroundColor #F1F5F9
+skinparam sequenceGroupBorderColor #94A3B8
+skinparam sequenceGroupBackgroundColor #F8FAFC
+skinparam sequenceGroupFontColor #0F172A
+skinparam sequenceGroupHeaderFontColor #1E40AF
+skinparam sequenceDividerBorderColor #334155
+skinparam sequenceDividerBackgroundColor #F1F5F9
+skinparam sequenceDividerFontColor #1E40AF
+skinparam sequenceDividerFontStyle bold
+skinparam sequenceBoxBorderColor #94A3B8
+skinparam sequenceBoxBackgroundColor #F8FAFC
+skinparam sequenceActorBorderColor #1E40AF
+skinparam sequenceActorBackgroundColor #DBEAFE
+skinparam sequenceActorFontColor #0F172A
+
+skinparam stateBorderColor #334155
+skinparam stateBackgroundColor #F8FAFC
+skinparam stateFontColor #0F172A
+skinparam stateArrowColor #334155
+skinparam stateAttributeFontColor #475569
+skinparam stateMessageAlignment center
+skinparam stateArrowThickness 1
+skinparam statePadding 12
+
+skinparam packageBorderColor #334155
+skinparam packageBackgroundColor #F8FAFC
+skinparam packageFontColor #0F172A
+skinparam packageFontStyle bold
+skinparam componentBorderColor #1E40AF
+skinparam componentBackgroundColor #DBEAFE
+skinparam componentFontColor #0F172A
+skinparam componentStyle rectangle
+
+skinparam rectangleBorderColor #334155
+skinparam rectangleBackgroundColor #F8FAFC
+skinparam rectangleFontColor #0F172A
+skinparam rectangleFontStyle bold
+
+skinparam arrowColor #334155
+skinparam arrowFontColor #475569
+skinparam arrowFontSize 10
+skinparam arrowMessageAlignment center
+
+skinparam activityBorderColor #334155
+skinparam activityBackgroundColor #DBEAFE
+skinparam activityFontColor #0F172A
+
+mainframe **sd** Graceful Shutdown with Plugins
+
+participant "OS Signal" as Signal
+    participant "GoCache Server" as Server
+    participant "Plugin Manager" as PluginMgr
+    participant "Plugin Process" as Plugin
+    participant "Client\nConnections" as Clients
+    participant "Background\nWorkers" as Workers
+
+    Signal -> Server : SIGTERM / SIGINT
+
+    == Step 1: Stop New Connections ==
+
+    Server -> Server : Close listener
+
+    == Step 2: Plugin Shutdown ==
+
+    Server -> PluginMgr : Initiate plugin shutdown
+    PluginMgr -> Plugin : SHUTDOWN (timeout=5s)
+    activate Plugin
+    Plugin -> Plugin : Stop workers
+    Plugin - -> PluginMgr : SHUTDOWN_ACK
+    deactivate Plugin
+
+    alt Timeout
+        PluginMgr -[#EF4444]-> Plugin : SIGKILL (force)
+    end
+
+    == Step 3: Wait Clients ==
+
+    Server -> Clients : Wait (timeout=10s)
+    Clients - -> Server : All disconnected
+
+    == Step 4: Stop Workers ==
+
+    Server -> Workers : STOP
+
+    == Step 5: Save Snapshot ==
+
+    Server -> Server : persistence.SaveSnapshot()
+
+    == Step 6: Stop Engine ==
+
+    Server -> Server : engine.Stop()
+
+Server - -> Signal : Clean exit
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 17.0.18+8
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

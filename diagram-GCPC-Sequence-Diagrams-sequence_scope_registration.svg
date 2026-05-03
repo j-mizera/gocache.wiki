@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1106px" preserveAspectRatio="none" style="width:1209px;height:1106px;" version="1.1" viewBox="0 0 1209 1106" width="1209px" zoomAndPan="magnify"><defs/><g><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="241" x="479.5" y="21.1387">Plugin Scope Registration &amp; Validation</text><rect fill="#FFFFFF" height="306.9063" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="1174" x="13" y="326.2344"/><rect fill="#FFFFFF" height="102.1719" style="stroke: none; stroke-width: 1.0;" width="1174" x="13" y="530.9688"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="100" x2="100" y1="59.9375" y2="1068.5859"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="386" x2="386" y1="59.9375" y2="1068.5859"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="608" x2="608" y1="59.9375" y2="1068.5859"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="772" x2="772" y1="59.9375" y2="1068.5859"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="936" x2="936" y1="59.9375" y2="1068.5859"/><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1100" x2="1100" y1="59.9375" y2="1068.5859"/><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="33" y="30.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="104" x="48" y="49.1074">Plugin Process</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="33" y="1067.5859"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="104" x="48" y="1085.7246">Plugin Process</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="319" y="30.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="63" x="354.5" y="49.1074">Manager</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="319" y="1067.5859"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="63" x="354.5" y="1085.7246">Manager</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="541" y="30.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="552" y="49.1074">Scope Validator</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="541" y="1067.5859"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="552" y="1085.7246">Scope Validator</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="705" y="30.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="96" x="724" y="49.1074">Config (YAML)</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="705" y="1067.5859"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="96" x="724" y="1085.7246">Config (YAML)</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="869" y="30.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="106" x="883" y="49.1074">Scope Registry</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="869" y="1067.5859"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="106" x="883" y="1085.7246">Scope Registry</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="1033" y="30.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="107" x="1046.5" y="49.1074">Plugin Registry</text><rect fill="#DBEAFE" height="27.9688" rx="4" ry="4" style="stroke: #1E40AF; stroke-width: 1.5;" width="134" x="1033" y="1067.5859"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="107" x="1046.5" y="1085.7246">Plugin Registry</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="1194" x="3" y="89.9219"/><line style="stroke: #334155; stroke-width: 1.0;" x1="3" x2="1197" y1="89.9219" y2="89.9219"/><line style="stroke: #334155; stroke-width: 1.0;" x1="3" x2="1197" y1="92.9219" y2="92.9219"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="132" x="534" y="79.9375"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="114" x="540" y="95.0762">Plugin Connects</text><polygon fill="#334155" points="374,183.75,384,187.75,374,191.75,378,187.75" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="100" x2="380" y1="187.75" y2="187.75"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="62" x="212" y="125.1885">RegisterV1 {</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="70" x="211" y="136.8291">name: "kafka"</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="210" x="141" y="148.4697">requested_scopes: ["write", "keys:kafka:*"]</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="256" x="118" y="160.1104">commands: [KAFKA:PRODUCE, KAFKA:CONSUME]</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="42" x="225" y="171.751">hooks: []</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="6" x="240" y="183.3916">}</text><polygon fill="#334155" points="760,221.0313,770,225.0313,760,229.0313,764,225.0313" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="386" x2="766" y1="225.0313" y2="225.0313"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="93" x="532.5" y="209.0322">Get allowed scopes</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="53" x="552.5" y="220.6729">for "kafka"</text><polygon fill="#334155" points="397,246.6719,387,250.6719,397,254.6719,393,250.6719" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="391" x2="771" y1="250.6719" y2="250.6719"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="159" x="499.5" y="246.3135">allowed: ["write", "keys:kafka:*"]</text><polygon fill="#334155" points="596,307.2344,606,311.2344,596,315.2344,600,311.2344" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="386" x2="602" y1="311.2344" y2="311.2344"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="43" x="475.5" y="271.9541">Validate(</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="177" x="411.5" y="283.5947">requested=["write", "keys:kafka:*"],</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="161" x="419.5" y="295.2354">allowed=["write", "keys:kafka:*"]</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="4" x="495" y="306.876">)</text><path d="M17,326.2344 L77,326.2344 L77,331.2344 L67,341.2344 L13,341.2344 L13,330.2344 " fill="#F8FAFC" style="stroke: #94A3B8; stroke-width: 1.0;"/><rect fill="none" height="306.9063" rx="4" ry="4" style="stroke: #94A3B8; stroke-width: 2.0;" width="1174" x="13" y="326.2344"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="19" x="28" y="338.373">alt</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="247" x="92" y="339.373">[All requested scopes are allowed]</text><polygon fill="#334155" points="397,355.8438,387,359.8438,397,363.8438,393,359.8438" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="391" x2="607" y1="359.8438" y2="359.8438"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="189" x="402.5" y="355.4854">OK (granted=["write", "keys:kafka:*"])</text><polygon fill="#334155" points="924,381.4844,934,385.4844,924,389.4844,928,385.4844" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="386" x2="930" y1="385.4844" y2="385.4844"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="153" x="584.5" y="381.126">Store("kafka", granted_scopes)</text><polygon fill="#334155" points="397,407.125,387,411.125,397,415.125,393,411.125" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="391" x2="935" y1="411.125" y2="411.125"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="15" x="653.5" y="406.7666">OK</text><polygon fill="#334155" points="1088,432.7656,1098,436.7656,1088,440.7656,1092,436.7656" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0;" x1="386" x2="1094" y1="436.7656" y2="436.7656"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="139" x="673.5" y="432.4072">Register plugin + commands</text><polygon fill="#334155" points="397,458.4063,387,462.4063,397,466.4063,393,462.4063" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="391" x2="1099" y1="462.4063" y2="462.4063"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="15" x="735.5" y="458.0479">OK</text><polygon fill="#334155" points="111,518.9688,101,522.9688,111,526.9688,107,522.9688" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="105" x2="385" y1="522.9688" y2="522.9688"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="79" x="203.5" y="483.6885">RegisterAckV1 {</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="70" x="211" y="495.3291">accepted: true</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="199" x="146.5" y="506.9697">granted_scopes: ["write", "keys:kafka:*"]</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="6" x="240" y="518.6104">}</text><line style="stroke: #94A3B8; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="13" x2="1187" y1="531.9688" y2="531.9688"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="255" x="18" y="543.1074">[Requested scope exceeds allowed]</text><polygon fill="#334155" points="397,560.5781,387,564.5781,397,568.5781,393,564.5781" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="391" x2="607" y1="564.5781" y2="564.5781"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="198" x="398" y="560.2197">REJECTED ("scope 'admin' not allowed")</text><polygon fill="#334155" points="111,621.1406,101,625.1406,111,629.1406,107,625.1406" style="stroke: #334155; stroke-width: 1.0;"/><line style="stroke: #334155; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="105" x2="385" y1="625.1406" y2="625.1406"/><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="79" x="203.5" y="585.8604">RegisterAckV1 {</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="73" x="209.5" y="597.501">accepted: false</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="203" x="144.5" y="609.1416">reason: "scope 'admin' not in allowed set"</text><text fill="#475569" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="10" lengthAdjust="spacingAndGlyphs" textLength="6" x="240" y="620.7822">}</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="1194" x="3" y="660.125"/><line style="stroke: #334155; stroke-width: 1.0;" x1="3" x2="1197" y1="660.125" y2="660.125"/><line style="stroke: #334155; stroke-width: 1.0;" x1="3" x2="1197" y1="663.125" y2="663.125"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="249" x="475.5" y="650.1406"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="231" x="481.5" y="665.2793">Scope Hierarchy (Implicit Grants)</text><path d="M492,691.1094 L492,859.1094 A4,4 0 0 0 496,863.1094 L720,863.1094 A4,4 0 0 0 724,859.1094 L724,697.1094 L714,687.1094 L496,687.1094 A4,4 0 0 0 492,691.1094 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><path d="M714,687.1094 L714,695.1094 A2,2 0 0 0 716,697.1094 L724,697.1094 L714,687.1094 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="103" x="498" y="702.3198">Scope hierarchy</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="101" x="601" y="702.3198">: admin &gt; write &gt;</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="26" x="498" y="715.1245">read</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="0" x="502" y="727.9292"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="197" x="498" y="740.7339">If config allows "write", plugin also</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="65" x="498" y="753.5386">gets "read"</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="207" x="498" y="766.3433">(write implies read). Explicit "admin"</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="48" x="498" y="779.1479">required</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="156" x="498" y="791.9526">for server-level operations.</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="0" x="502" y="804.7573"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="174" x="498" y="817.562">Hook scopes are independent:</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="206" x="498" y="830.3667">"hook:pre" and "hook:post" must be</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="58" x="498" y="843.1714">requested</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="136" x="498" y="855.9761">and allowed separately.</text><rect fill="#F1F5F9" height="3" style="stroke: #F1F5F9; stroke-width: 1.0;" width="1194" x="3" y="888.5547"/><line style="stroke: #334155; stroke-width: 1.0;" x1="3" x2="1197" y1="888.5547" y2="888.5547"/><line style="stroke: #334155; stroke-width: 1.0;" x1="3" x2="1197" y1="891.5547" y2="891.5547"/><rect fill="#F1F5F9" height="21.9688" style="stroke: #334155; stroke-width: 2.0;" width="178" x="511" y="878.5703"/><text fill="#1E40AF" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="160" x="517" y="893.709">No Config = No Scopes</text><path d="M658,919.5391 L658,1049.5391 A4,4 0 0 0 662,1053.5391 L882,1053.5391 A4,4 0 0 0 886,1049.5391 L886,925.5391 L876,915.5391 L662,915.5391 A4,4 0 0 0 658,919.5391 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><path d="M876,915.5391 L876,923.5391 A2,2 0 0 0 878,925.5391 L886,925.5391 L876,915.5391 " fill="#FFFDE7" style="stroke: #94A3B8; stroke-width: 1.0;"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="187" x="664" y="930.7495">If no overrides exist for a plugin,</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="156" x="664" y="943.5542">default scope = ["read"]</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="32" x="824" y="943.5542">(least</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="56" x="664" y="956.3589">privilege).</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="0" x="668" y="969.1636"/><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="184" x="664" y="981.9683">Plugins that need more must be</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="48" x="664" y="994.7729">explicitly</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="160" x="664" y="1007.5776">configured in gocache.yaml:</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="58" x="672" y="1020.3823">overrides:</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="34" x="680" y="1033.187">kafka:</text><text fill="#0F172A" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="183" x="688" y="1045.9917">scopes: ["write", "keys:kafka:*"]</text><!--MD5=[39315c8dabdd44d0c932cf035103f563]
+@startuml sequence_scope_registration
+
+
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "JetBrains Mono, Fira Code, Consolas, monospace"
+skinparam defaultFontSize 12
+skinparam defaultFontColor #0F172A
+skinparam roundCorner 8
+skinparam wrapWidth 220
+skinparam minClassWidth 120
+skinparam linetype ortho
+skinparam ranksep 50
+skinparam nodesep 30
+
+skinparam frameBorderColor #334155
+skinparam frameBackgroundColor #FFFFFF
+skinparam frameFontColor #0F172A
+skinparam frameFontSize 16
+skinparam frameFontStyle bold
+
+skinparam noteBorderColor #94A3B8
+skinparam noteBackgroundColor #FFFDE7
+skinparam noteFontColor #0F172A
+skinparam noteFontSize 11
+
+skinparam sequenceArrowThickness 1.5
+skinparam sequenceArrowColor #334155
+skinparam sequenceParticipantBorderColor #1E40AF
+skinparam sequenceParticipantBackgroundColor #DBEAFE
+skinparam sequenceParticipantFontColor #0F172A
+skinparam sequenceParticipantFontStyle bold
+skinparam sequenceParticipantPadding 10
+skinparam sequenceMessageAlignment center
+skinparam sequenceLifeLineBorderColor #94A3B8
+skinparam sequenceLifeLineBackgroundColor #F1F5F9
+skinparam sequenceGroupBorderColor #94A3B8
+skinparam sequenceGroupBackgroundColor #F8FAFC
+skinparam sequenceGroupFontColor #0F172A
+skinparam sequenceGroupHeaderFontColor #1E40AF
+skinparam sequenceDividerBorderColor #334155
+skinparam sequenceDividerBackgroundColor #F1F5F9
+skinparam sequenceDividerFontColor #1E40AF
+skinparam sequenceDividerFontStyle bold
+skinparam sequenceBoxBorderColor #94A3B8
+skinparam sequenceBoxBackgroundColor #F8FAFC
+skinparam sequenceActorBorderColor #1E40AF
+skinparam sequenceActorBackgroundColor #DBEAFE
+skinparam sequenceActorFontColor #0F172A
+
+skinparam stateBorderColor #334155
+skinparam stateBackgroundColor #F8FAFC
+skinparam stateFontColor #0F172A
+skinparam stateArrowColor #334155
+skinparam stateAttributeFontColor #475569
+skinparam stateMessageAlignment center
+skinparam stateArrowThickness 1
+skinparam statePadding 12
+
+skinparam packageBorderColor #334155
+skinparam packageBackgroundColor #F8FAFC
+skinparam packageFontColor #0F172A
+skinparam packageFontStyle bold
+skinparam componentBorderColor #1E40AF
+skinparam componentBackgroundColor #DBEAFE
+skinparam componentFontColor #0F172A
+skinparam componentStyle rectangle
+
+skinparam rectangleBorderColor #334155
+skinparam rectangleBackgroundColor #F8FAFC
+skinparam rectangleFontColor #0F172A
+skinparam rectangleFontStyle bold
+
+skinparam arrowColor #334155
+skinparam arrowFontColor #475569
+skinparam arrowFontSize 10
+skinparam arrowMessageAlignment center
+
+skinparam activityBorderColor #334155
+skinparam activityBackgroundColor #DBEAFE
+skinparam activityFontColor #0F172A
+
+title Plugin Scope Registration & Validation
+
+participant "Plugin Process" as Plugin
+participant "Manager" as Mgr
+participant "Scope Validator" as Val
+participant "Config (YAML)" as Cfg
+participant "Scope Registry" as Reg
+participant "Plugin Registry" as PReg
+
+== Plugin Connects ==
+
+Plugin -> Mgr : RegisterV1 {\n  name: "kafka"\n  requested_scopes: ["write", "keys:kafka:*"]\n  commands: [KAFKA:PRODUCE, KAFKA:CONSUME]\n  hooks: []\n}
+
+Mgr -> Cfg : Get allowed scopes\nfor "kafka"
+Cfg - -> Mgr : allowed: ["write", "keys:kafka:*"]
+
+Mgr -> Val : Validate(\n  requested=["write", "keys:kafka:*"],\n  allowed=["write", "keys:kafka:*"]\n)
+
+alt All requested scopes are allowed
+    Val - -> Mgr : OK (granted=["write", "keys:kafka:*"])
+    Mgr -> Reg : Store("kafka", granted_scopes)
+    Reg - -> Mgr : OK
+    Mgr -> PReg : Register plugin + commands
+    PReg - -> Mgr : OK
+    Mgr - -> Plugin : RegisterAckV1 {\n  accepted: true\n  granted_scopes: ["write", "keys:kafka:*"]\n}
+else Requested scope exceeds allowed
+    Val - -> Mgr : REJECTED ("scope 'admin' not allowed")
+    Mgr - -> Plugin : RegisterAckV1 {\n  accepted: false\n  reason: "scope 'admin' not in allowed set"\n}
+end
+
+== Scope Hierarchy (Implicit Grants) ==
+
+note over Val
+  **Scope hierarchy**: admin > write > read
+
+  If config allows "write", plugin also gets "read"
+  (write implies read). Explicit "admin" required
+  for server-level operations.
+
+  Hook scopes are independent:
+  "hook:pre" and "hook:post" must be requested
+  and allowed separately.
+end note
+
+== No Config = No Scopes ==
+
+note over Cfg
+  If no overrides exist for a plugin,
+  **default scope = ["read"]** (least privilege).
+
+  Plugins that need more must be explicitly
+  configured in gocache.yaml:
+    overrides:
+      kafka:
+        scopes: ["write", "keys:kafka:*"]
+end note
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 10:22:07 UTC 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 17.0.18+8
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>
