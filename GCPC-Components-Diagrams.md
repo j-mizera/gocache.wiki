@@ -21,7 +21,7 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ## components_hooks_priority
 
-_(rendering failed — see CI logs)_
+![components_hooks_priority](diagram-GCPC-Components-Diagrams-components_hooks_priority.svg)
 
 ## components_ipc
 
