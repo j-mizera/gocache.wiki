@@ -1,3 +1,4 @@
+
 # Gobservability Plugin
 
 Prometheus metrics exporter for GoCache. Hooks every command via a post-hook, tracks per-command counters and latency histograms, and serves a `/metrics` HTTP endpoint in Prometheus text exposition format.

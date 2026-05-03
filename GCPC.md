@@ -1,3 +1,4 @@
+
 # GCPC -- GoCache Plugin Communication Protocol
 
 GCPC is the binary protocol used for communication between the GoCache server and its plugins. Plugins run as separate OS processes and connect to the server over Unix domain sockets. All messages are Protobuf-encoded, versioned, and multiplexed via correlation IDs.

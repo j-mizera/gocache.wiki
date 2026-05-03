@@ -1,3 +1,4 @@
+
 # GoCache Server
 
 The server is the core component of GoCache -- a Redis-compatible in-memory cache with a microkernel architecture. It handles RESP protocol parsing, command evaluation, memory management, persistence, and plugin orchestration.
