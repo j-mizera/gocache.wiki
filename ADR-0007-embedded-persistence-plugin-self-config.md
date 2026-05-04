@@ -1,4 +1,6 @@
 
+> **Superseded by [ADR-0008](ADR-0008-plugin-config-and-reload-contract)**: this ADR's premise — *"plugins use viper natively"* — leaks the server's choice of config library across the `api/` boundary. ADR-0008 keeps the self-configuration model but defines a typed `PluginConfig` view and `ReloadHandler` capability in `api/config`, hiding viper inside `pkg/config`. The registration mechanism (compile-time blank import + `init()` + `RegisterSnapshotProvider`) and the server-orchestration scope of `api/config.PersistenceConfig` are both preserved.
+
 # ADR-0007: Embedded persistence plugins self-configure via viper
 
 ## Context
