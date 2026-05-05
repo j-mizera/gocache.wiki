@@ -25,9 +25,9 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0003](ADR-0003-mutation-feed-and-fsync) | Mutation feed: group commit + fsync policy | accepted | 2026-05-03 |
 | [0004](ADR-0004-command-namespacing) | Persistence command namespacing | proposed | 2026-05-03 |
 | [0005](ADR-0005-snapshot-wire-and-file-format) | Snapshot wire and file format | accepted | 2026-05-03 |
-| [0006](ADR-0006-builtin-vs-third-party-transport) | Built-in vs third-party plugin transport | proposed | 2026-05-03 |
+| [0006](ADR-0006-builtin-vs-third-party-transport) | Built-in vs third-party plugin transport | accepted | 2026-05-03 |
 | [0007](ADR-0007-embedded-persistence-plugin-self-config) | Embedded persistence plugins self-configure via viper | superseded by ADR-0008 | 2026-05-04 |
-| [0008](ADR-0008-plugin-config-and-reload-contract) | Plugin config and reload contract is library-agnostic | proposed | 2026-05-04 |
+| [0008](ADR-0008-plugin-config-and-reload-contract) | Plugin config and reload contract is library-agnostic | accepted | 2026-05-04 |
 
 ## Writing a new ADR
 
