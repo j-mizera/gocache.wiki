@@ -28,6 +28,13 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0006](ADR-0006-builtin-vs-third-party-transport) | Built-in vs third-party plugin transport | accepted | 2026-05-03 |
 | [0007](ADR-0007-embedded-persistence-plugin-self-config) | Embedded persistence plugins self-configure via viper | superseded by ADR-0008 | 2026-05-04 |
 | [0008](ADR-0008-plugin-config-and-reload-contract) | Plugin config and reload contract is library-agnostic | accepted | 2026-05-04 |
+| [0009](ADR-0009-rename-evaluator-to-pipeline) | Rename evaluator to pipeline | proposed | 2026-05-19 |
+| [0010](ADR-0010-direct-shard-mutex-dispatch) | Replace channel dispatch with direct shard mutex | proposed | 2026-05-19 |
+| [0011](ADR-0011-default-256-shards) | Increase default shard count to 256 | accepted | 2026-05-19 |
+| [0012](ADR-0012-read-lock-dispatch) | Read-lock dispatch for read-only commands | accepted | 2026-05-19 |
+| [0013](ADR-0013-pipeline-batch-coalescing) | Pipeline batch coalescing | accepted | 2026-05-19 |
+| [0014](ADR-0014-pipelined-performance-limits) | Pipelined performance limits audit | accepted | 2026-05-19 |
+| [0015](ADR-0015-mset-allocation-reduction) | MSET allocation reduction | accepted | 2026-05-19 |
 
 ## Writing a new ADR
 
