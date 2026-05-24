@@ -37,6 +37,7 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0015](ADR-0015-mset-allocation-reduction) | MSET allocation reduction | accepted | 2026-05-19 |
 | [0016](ADR-0016-aof-wire-and-file-format) | AOF wire and file format | accepted | 2026-05-21 |
 | [0017](ADR-0017-mutation-replay-execution-path) | Mutation replay execution path | accepted | 2026-05-21 |
+| [0018](ADR-0018-plugin-config-autonomy) | Plugin config autonomy (BindEnv + MergeFile) | proposed | 2026-05-24 |
 
 ## Writing a new ADR
 
