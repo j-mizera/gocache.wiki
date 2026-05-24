@@ -35,8 +35,8 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0013](ADR-0013-pipeline-batch-coalescing) | Pipeline batch coalescing | accepted | 2026-05-19 |
 | [0014](ADR-0014-pipelined-performance-limits) | Pipelined performance limits audit | accepted | 2026-05-19 |
 | [0015](ADR-0015-mset-allocation-reduction) | MSET allocation reduction | accepted | 2026-05-19 |
-| [0016](ADR-0016-aof-wire-and-file-format) | AOF wire and file format | proposed | 2026-05-21 |
-| [0017](ADR-0017-mutation-replay-execution-path) | Mutation replay execution path | proposed | 2026-05-21 |
+| [0016](ADR-0016-aof-wire-and-file-format) | AOF wire and file format | accepted | 2026-05-21 |
+| [0017](ADR-0017-mutation-replay-execution-path) | Mutation replay execution path | accepted | 2026-05-21 |
 
 ## Writing a new ADR
 

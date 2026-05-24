@@ -3,6 +3,10 @@
 _Auto-generated from `docs/server/design/sequence/*.puml` on every push to `main`._
 _Source PlantUML files live in the repo; SVGs below are rendered in the wiki sync workflow._
 
+## sequence_aof
+
+![sequence_aof](diagram-Server-Sequence-Diagrams-sequence_aof.svg)
+
 ## sequence_boot_crash_survivability
 
 ![sequence_boot_crash_survivability](diagram-Server-Sequence-Diagrams-sequence_boot_crash_survivability.svg)
