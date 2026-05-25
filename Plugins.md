@@ -101,6 +101,7 @@ Embedded plugins are not scope-checked — they run with full server privilege. 
 
 ## See also
 
+- [docs/plugins/sdk-guide.md](sdk-guide.md) — Full SDK guide: writing IPC and embedded plugins, interfaces, config, operations, logging.
 - [docs/server/README.md](Server) — Server overview, build, run, configuration, env vars.
 - [docs/server/design/component/](Server-Components-Diagrams) — Component diagrams (core, memory eviction, event bus ring).
 - [docs/server/design/sequence/](Server-Sequence-Diagrams) — Sequence diagrams (command flow, persistence, transactions, graceful shutdown).
