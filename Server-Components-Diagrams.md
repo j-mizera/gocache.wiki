@@ -7,6 +7,10 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ![components](diagram-Server-Components-Diagrams-components.svg)
 
+## components_client_push
+
+![components_client_push](diagram-Server-Components-Diagrams-components_client_push.svg)
+
 ## components_config
 
 ![components_config](diagram-Server-Components-Diagrams-components_config.svg)

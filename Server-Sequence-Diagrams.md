@@ -27,6 +27,10 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ![sequence_persistence](diagram-Server-Sequence-Diagrams-sequence_persistence.svg)
 
+## sequence_pubsub
+
+![sequence_pubsub](diagram-Server-Sequence-Diagrams-sequence_pubsub.svg)
+
 ## sequence_transaction
 
 ![sequence_transaction](diagram-Server-Sequence-Diagrams-sequence_transaction.svg)
