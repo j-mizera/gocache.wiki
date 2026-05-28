@@ -26,6 +26,10 @@ We add three generic primitives to GCPC and the server:
 
 Connections are identified by `connOp.ID` (the connection operation ID), exposed to plugins as `_connection_id` in the context map.
 
+### Performance budget follow-up
+
+This ADR remains accepted for the generic push primitive. ADR-0022 adds the performance budget and optimization sequence for the current implementation: direct `ClientPushV1` writes are a correct first data path, but benchmark captures show the current Pub/Sub fanout path is outside the <=20% modular overhead budget for fanout0/fanout1. Future work should optimize batching/backpressure or add a specialized built-in data-plane before treating Pub/Sub performance as accepted.
+
 ## Alternatives Considered
 
 ### Alternative 1: Dedicated push socket per connection

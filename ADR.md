@@ -39,6 +39,10 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0017](ADR-0017-mutation-replay-execution-path) | Mutation replay execution path | accepted | 2026-05-21 |
 | [0018](ADR-0018-plugin-config-autonomy) | Plugin config autonomy (BindEnv + MergeFile) | proposed | 2026-05-24 |
 | [0019](ADR-0019-unified-plugin-config-delivery) | Unified plugin config delivery | proposed | 2026-05-25 |
+| [0020](ADR-0020-client-push-via-gcpc) | Client Push via GCPC | accepted | 2026-05-26 |
+| [0021](ADR-0021-commons-package-layer) | Introduce commons/ Package Layer | accepted | 2026-05-26 |
+| [0022](ADR-0022-modular-performance-budget) | Modular Performance Budget | accepted | 2026-05-28 |
+| [0023](ADR-0023-lifecycle-otlp-and-runtime-instrumentation) | Lifecycle OTLP and Runtime Instrumentation Split | accepted | 2026-05-28 |
 
 ## Writing a new ADR
 
