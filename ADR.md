@@ -43,6 +43,10 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0021](ADR-0021-commons-package-layer) | Introduce commons/ Package Layer | accepted | 2026-05-26 |
 | [0022](ADR-0022-modular-performance-budget) | Modular Performance Budget | accepted | 2026-05-28 |
 | [0023](ADR-0023-lifecycle-otlp-and-runtime-instrumentation) | Lifecycle OTLP and Runtime Instrumentation Split | accepted | 2026-05-28 |
+| [0024](ADR-0024-async-event-delivery-and-command-reaction-points) | Async Event Delivery and Command Reaction Points | proposed | 2026-05-29 |
+| [0025](ADR-0025-connection-evaluators-and-connection-events) | Connection Evaluators and Connection Events | proposed | 2026-05-29 |
+| [0026](ADR-0026-event-traffic-classes-and-backpressure) | Event Traffic Classes and Backpressure | proposed | 2026-05-29 |
+| [0027](ADR-0027-event-replay-cursors-and-gaps) | Event Replay, Cursors, and Gaps | proposed | 2026-05-29 |
 
 ## Writing a new ADR
 
