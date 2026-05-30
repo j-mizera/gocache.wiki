@@ -13,6 +13,8 @@
 
 ## v0.2 — Planned
 
+- Move metrics input from hook-phase `command.post` naming to ADR-0028 `operation.completed` summaries.
+- Request only the interest-mask detail needed for low-cardinality counters and histograms.
 - Connection gauge (`gocache_connections_active`) via connection events
 - Memory usage gauge (`gocache_memory_used_bytes`) via periodic cache stats query
 - Key count gauge (`gocache_keys_total`)

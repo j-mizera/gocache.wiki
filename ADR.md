@@ -47,6 +47,7 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0025](ADR-0025-connection-evaluators-and-connection-events) | Connection Evaluators and Connection Events | proposed | 2026-05-29 |
 | [0026](ADR-0026-event-traffic-classes-and-backpressure) | Event Traffic Classes and Backpressure | proposed | 2026-05-29 |
 | [0027](ADR-0027-event-replay-cursors-and-gaps) | Event Replay, Cursors, and Gaps | proposed | 2026-05-29 |
+| [0028](ADR-0028-operation-observability-and-log-records) | Operation Observability and Log Records | proposed | 2026-05-30 |
 
 ## Writing a new ADR
 
