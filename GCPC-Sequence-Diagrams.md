@@ -35,6 +35,10 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ![sequence_rex_metadata](diagram-GCPC-Sequence-Diagrams-sequence_rex_metadata.svg)
 
+## sequence_runtime_observability_export
+
+![sequence_runtime_observability_export](diagram-GCPC-Sequence-Diagrams-sequence_runtime_observability_export.svg)
+
 ## sequence_scope_enforcement
 
 ![sequence_scope_enforcement](diagram-GCPC-Sequence-Diagrams-sequence_scope_enforcement.svg)

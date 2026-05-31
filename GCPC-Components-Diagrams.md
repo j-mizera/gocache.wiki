@@ -39,3 +39,7 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ![components_plugin](diagram-GCPC-Components-Diagrams-components_plugin.svg)
 
+## components_runtime_observability
+
+![components_runtime_observability](diagram-GCPC-Components-Diagrams-components_runtime_observability.svg)
+
