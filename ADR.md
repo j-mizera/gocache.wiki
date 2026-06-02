@@ -48,11 +48,11 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0026](ADR-0026-event-traffic-classes-and-backpressure) | Event Traffic Classes and Backpressure | proposed | 2026-05-29 |
 | [0027](ADR-0027-event-replay-cursors-and-gaps) | Event Replay, Cursors, and Gaps | proposed | 2026-05-29 |
 | [0028](ADR-0028-operation-observability-and-log-records) | Operation Observability and Log Records | proposed | 2026-05-30 |
-| [0029](ADR-0029-operationtracker-sidecar-low-overhead-telemetry) | OperationTracker Sidecar for Low-Overhead Telemetry | proposed | 2026-06-01 |
+| [0029](ADR-0029-operationtracker-sidecar-low-overhead-telemetry) | OperationTracker Sidecar for Low-Overhead Telemetry | accepted | 2026-06-01 |
 | [0030](ADR-0030-gcpc-v1-observability-context-contract) | GCPC v1 Observability Context Contract | proposed | 2026-06-01 |
 | [0031](ADR-0031-operation-identity-export-contract) | Operation Identity Export Contract | proposed | 2026-06-01 |
-| [0032](ADR-0032-telemetry-context-version-ownership) | Telemetry Context Version Ownership | proposed | 2026-06-01 |
-| [0033](ADR-0033-common-operationtracker-sharding-contract) | Common OperationTracker Sharding Contract | proposed | 2026-06-01 |
+| [0032](ADR-0032-telemetry-context-version-ownership) | Telemetry Context Version Ownership | accepted | 2026-06-01 |
+| [0033](ADR-0033-common-operationtracker-sharding-contract) | Common OperationTracker Sharding Contract | accepted | 2026-06-01 |
 
 ## Writing a new ADR
 
