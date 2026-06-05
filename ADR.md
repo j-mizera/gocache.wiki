@@ -53,6 +53,7 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0031](ADR-0031-operation-identity-export-contract) | Operation Identity Export Contract | proposed | 2026-06-01 |
 | [0032](ADR-0032-telemetry-context-version-ownership) | Telemetry Context Version Ownership | accepted | 2026-06-01 |
 | [0033](ADR-0033-common-operationtracker-sharding-contract) | Common OperationTracker Sharding Contract | accepted | 2026-06-01 |
+| [0034](ADR-0034-zero-allocation-operation-telemetry-storage) | Zero-Allocation Operation Telemetry Storage | proposed | 2026-06-03 |
 
 ## Writing a new ADR
 
