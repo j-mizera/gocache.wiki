@@ -54,6 +54,8 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0032](ADR-0032-telemetry-context-version-ownership) | Telemetry Context Version Ownership | accepted | 2026-06-01 |
 | [0033](ADR-0033-common-operationtracker-sharding-contract) | Common OperationTracker Sharding Contract | accepted | 2026-06-01 |
 | [0034](ADR-0034-zero-allocation-operation-telemetry-storage) | Zero-Allocation Operation Telemetry Storage | proposed | 2026-06-03 |
+| [0035](ADR-0035-no-sink-fast-path-decision) | No-sink fast-path decision — always-on telemetry with measured fallback | accepted | 2026-06-05 |
+| [0036](ADR-0036-batch-level-pipelined-operation-telemetry) | Batch-Level Pipelined Operation Telemetry | proposed | 2026-06-09 |
 
 ## Writing a new ADR
 
