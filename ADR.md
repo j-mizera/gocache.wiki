@@ -56,6 +56,7 @@ proposed → accepted → [deprecated | superseded by ADR-NNNN]
 | [0034](ADR-0034-zero-allocation-operation-telemetry-storage) | Zero-Allocation Operation Telemetry Storage | proposed | 2026-06-03 |
 | [0035](ADR-0035-no-sink-fast-path-decision) | No-sink fast-path decision — always-on telemetry with measured fallback | accepted | 2026-06-05 |
 | [0036](ADR-0036-batch-level-pipelined-operation-telemetry) | Batch-Level Pipelined Operation Telemetry | proposed | 2026-06-09 |
+| [0037](ADR-0037-telemetry-tmpfs-shared-memory-ipc) | Telemetry tmpfs Shared-Memory IPC Architecture | proposed | 2026-06-24 |
 
 ## Writing a new ADR
 

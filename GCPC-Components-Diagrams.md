@@ -43,3 +43,7 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ![components_runtime_observability](diagram-GCPC-Components-Diagrams-components_runtime_observability.svg)
 
+## components_telemetry_tmpfs
+
+![components_telemetry_tmpfs](diagram-GCPC-Components-Diagrams-components_telemetry_tmpfs.svg)
+

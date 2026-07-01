@@ -51,3 +51,7 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ![sequence_sync_reaction_points](diagram-GCPC-Sequence-Diagrams-sequence_sync_reaction_points.svg)
 
+## sequence_telemetry_tmpfs
+
+![sequence_telemetry_tmpfs](diagram-GCPC-Sequence-Diagrams-sequence_telemetry_tmpfs.svg)
+

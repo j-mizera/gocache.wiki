@@ -23,3 +23,7 @@ _Source PlantUML files live in the repo; SVGs below are rendered in the wiki syn
 
 ![state_scope_resolution](diagram-GCPC-State-Diagrams-state_scope_resolution.svg)
 
+## state_tmpfs_file_lifecycle
+
+![state_tmpfs_file_lifecycle](diagram-GCPC-State-Diagrams-state_tmpfs_file_lifecycle.svg)
+
